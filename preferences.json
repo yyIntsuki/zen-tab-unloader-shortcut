@@ -1,0 +1,9 @@
+[
+  {
+    "property": "mod.zen-tab-unloader-shortcut.shortcut",
+    "label": "Unload tab shortcut (e.g. Accel+Shift+U, Ctrl+Alt+W, Super+Shift+K)",
+    "type": "string",
+    "defaultValue": "Accel+Shift+U",
+    "placeholder": "Accel+Shift+U"
+  }
+]

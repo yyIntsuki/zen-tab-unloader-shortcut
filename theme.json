@@ -1,0 +1,28 @@
+{
+    "id": "zen-tab-unloader-shortcut",
+    "name": "Zen Tab Unloader Shortcut",
+    "description": "Unload the current tab with a keyboard shortcut (default Ctrl+Shift+U, Cmd+Shift+U on macOS), using Zen's native unload behavior. The shortcut can be changed in the mod's settings.",
+    "author": "Intsuki",
+    "version": "1.0.0",
+    "scripts": {
+        "tab-unloader.uc.js": {
+            "include": [
+                "chrome://browser/content/browser.xhtml"
+            ]
+        }
+    },
+    "preferences": "preferences.json",
+    "tags": [
+        "tabs",
+        "shortcut",
+        "hotkey",
+        "productivity"
+    ],
+    "fork": [
+        "zen"
+    ],
+    "homepage": "https://github.com/yyIntsuki/zen-tab-unloader-shortcut",
+    "readme": "https://raw.githubusercontent.com/yyIntsuki/zen-tab-unloader-shortcut/main/README.MD",
+    "createdAt": "2026-12-31",
+    "updatedAt": "2026-12-31"
+}
