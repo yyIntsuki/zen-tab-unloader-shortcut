@@ -1,3 +1,9 @@
+// ==UserScript==
+// @name         Zen Tab Unloader Shortcut
+// @description  Unload the current tab with a configurable keyboard shortcut, using Zen's native unload.
+// @include      chrome://browser/content/browser.xhtml
+// ==/UserScript==
+
 (function () {
     "use strict";
 
